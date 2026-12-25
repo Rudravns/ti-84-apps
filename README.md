@@ -65,8 +65,8 @@ Contributions are welcome. Please:
 
 ## License
 
-Add a LICENSE file to the repo if you want to specify a license. If no license is present, assume the code is proprietary to the repository owner.
+MIT License
 
 ## Contact
 
-If you want help adding a specific program to your calculator or need the program converted to another format, open an issue or contact the repository owner.
+If you want help adding a specific program to your calculator or need the program converted to another format, open an issue =.
